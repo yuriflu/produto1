@@ -1,0 +1,12 @@
+CREATE TABLE produtos (
+    idproduto SERIAL PRIMARY KEY,
+    produtonome VARCHAR(100) NOT NULL,
+    produtopreco DECIMAL(10,2) NOT NULL,
+    produtostatus CHAR(1) DEFAULT 't'
+);
+
+-- Vamos inserir alguns dados de teste para você ver a tabela funcionando:
+INSERT INTO produtos (produtonome, produtopreco, produtostatus) VALUES 
+('Teclado Mecânico', 250.00, 't'),
+('Mouse Gamer', 120.50, 't'),
+('Monitor 144hz', 1100.00, 'f');
